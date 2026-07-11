@@ -1,0 +1,155 @@
+/* General Page Styling */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #eef2f7;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+/* Sudoku Grid */
+
+#sudoku-grid {
+    display: grid;
+    grid-template-columns: repeat(9, 55px);
+    grid-template-rows: repeat(9, 55px);
+}
+
+/* Individual Cell */
+
+#sudoku-grid input {
+
+    width: 55px;
+    height: 55px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    border: 1px solid #bdbdbd;
+
+    outline: none;
+
+    transition: 0.2s;
+
+    background: white;
+
+}
+
+/* Selected Cell */
+
+#sudoku-grid input:focus {
+
+    background: #dbeeff;
+
+    outline: 2px solid #1976d2;
+
+    outline-offset: -2px;
+
+}
+
+/* Thick Sudoku Borders */
+
+.top-border {
+    border-top: 3px solid black !important;
+}
+
+.left-border {
+    border-left: 3px solid black !important;
+}
+
+.right-border {
+    border-right: 3px solid black !important;
+}
+
+.bottom-border {
+    border-bottom: 3px solid black !important;
+}
+
+/* Highlight Row & Column */
+
+.highlight {
+    background-color: #e9f5ff !important;
+}
+/* Invalid Cell */
+
+.invalid {
+    background-color: #ffdddd !important;
+    color: #d32f2f !important;
+    border: 2px solid #d32f2f !important;
+}
+
+/* Valid Cell */
+
+.valid {
+    color: black;
+}
+/* Selected Cell */
+
+.selected {
+    background-color: #9fd5ff !important;
+}
+/* User / Original Numbers */
+
+.original {
+    color: black;
+    font-weight: bold;
+}
+
+/* Solver Generated Numbers */
+
+.solved {
+    color: #1565c0;
+    font-weight: bold;
+}
+/* Buttons */
+
+.buttons {
+
+    margin-top: 30px;
+
+}
+
+button {
+
+    padding: 12px 22px;
+
+    margin: 0 8px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #1976d2;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+}
+
+button:hover {
+
+    background: #0d5db8;
+
+}
